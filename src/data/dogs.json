@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Labrador Retriever",
+    "weight": 30,
+    "price": 6000,
+    "description": "Przyjazny, inteligentny i energiczny pies rodzinny. Uwielbia wodę, zabawę i kontakt z ludźmi."
+  },
+  {
+    "id": 2,
+    "name": "Chihuahua",
+    "weight": 2,
+    "price": 5000,
+    "description": "Jedna z najmniejszych ras psów. Odważna, czujna i bardzo przywiązana do swojego właściciela."
+  },
+  {
+    "id": 3,
+    "name": "Owczarek niemiecki",
+    "weight": 32,
+    "price": 5000,
+    "description": "Inteligentny i lojalny pies pracujący. Doskonale sprawdza się jako pies stróżujący i rodzinny."
+  },
+  {
+    "id": 4,
+    "name": "Golden Retriever",
+    "weight": 30,
+    "price": 6500,
+    "description": "Łagodny, przyjazny i cierpliwy pies. Świetny towarzysz rodzin z dziećmi."
+  },
+  {
+    "id": 5,
+    "name": "Bulldog francuski",
+    "weight": 12,
+    "price": 8000,
+    "description": "Towarzyski i spokojny pies o charakterystycznym wyglądzie. Lubi odpoczynek i bliskość człowieka."
+  },
+  {
+    "id": 6,
+    "name": "Yorkshire Terrier",
+    "weight": 3,
+    "price": 5000,
+    "description": "Mały, energiczny i odważny pies. Ma długą, jedwabistą sierść i silną osobowość."
+  },
+  {
+    "id": 7,
+    "name": "Beagle",
+    "weight": 12,
+    "price": 4500,
+    "description": "Wesoły i ciekawski pies myśliwski. Ma doskonały węch i potrzebuje dużo ruchu."
+  },
+  {
+    "id": 8,
+    "name": "Siberian Husky",
+    "weight": 25,
+    "price": 6000,
+    "description": "Wytrzymały i energiczny pies zaprzęgowy. Wyróżnia się gęstą sierścią i często niebieskimi oczami."
+  },
+  {
+    "id": 9,
+    "name": "Rottweiler",
+    "weight": 45,
+    "price": 5500,
+    "description": "Silny, pewny siebie i lojalny pies. Wymaga odpowiedzialnego wychowania i konsekwentnego szkolenia."
+  },
+  {
+    "id": 10,
+    "name": "Pudel",
+    "weight": 8,
+    "price": 6500,
+    "description": "Bardzo inteligentny i łatwy do szkolenia pies. Ma kręconą sierść i przyjazne usposobienie."
+  },
+  {
+    "id": 11,
+    "name": "Shih Tzu",
+    "weight": 6,
+    "price": 5000,
+    "description": "Mały pies do towarzystwa. Jest łagodny, przyjazny i uwielbia spędzać czas z rodziną."
+  },
+  {
+    "id": 12,
+    "name": "Border Collie",
+    "weight": 20,
+    "price": 5500,
+    "description": "Jedna z najbardziej inteligentnych ras psów. Potrzebuje dużej aktywności fizycznej i umysłowej."
+  },
+  {
+    "id": 13,
+    "name": "Dachshund (Jamnik)",
+    "weight": 8,
+    "price": 4500,
+    "description": "Pies o wydłużonym tułowiu i krótkich nogach. Jest odważny, niezależny i bardzo ciekawski."
+  },
+  {
+    "id": 14,
+    "name": "Cavalier King Charles Spaniel",
+    "weight": 7,
+    "price": 7000,
+    "description": "Łagodny i przyjacielski pies do towarzystwa. Uwielbia kontakt z ludźmi i dobrze odnajduje się w rodzinie."
+  },
+  {
+    "id": 15,
+    "name": "Doberman",
+    "weight": 38,
+    "price": 6000,
+    "description": "Elegancki, silny i inteligentny pies. Jest oddany właścicielowi i posiada naturalny instynkt obronny."
+  },
+  {
+    "id": 16,
+    "name": "Shiba Inu",
+    "weight": 10,
+    "price": 8000,
+    "description": "Japońska rasa o niezależnym charakterze. Jest czujna, inteligentna i przypomina wyglądem lisa."
+  },
+  {
+    "id": 17,
+    "name": "Mops",
+    "weight": 8,
+    "price": 5500,
+    "description": "Mały, wesoły i towarzyski pies o charakterystycznym spłaszczonym pysku. Lubi spokojny tryb życia."
+  },
+  {
+    "id": 18,
+    "name": "Bernardyn",
+    "weight": 75,
+    "price": 6000,
+    "description": "Bardzo duży, spokojny i łagodny pies. Jest cierpliwy i przywiązany do swojej rodziny."
+  },
+  {
+    "id": 19,
+    "name": "Akita Inu",
+    "weight": 38,
+    "price": 9000,
+    "description": "Duży japoński pies znany z lojalności i niezależności. Jest odważny, spokojny i wierny właścicielowi."
+  },
+  {
+    "id": 20,
+    "name": "Cocker Spaniel Angielski",
+    "weight": 13,
+    "price": 5500,
+    "description": "Wesoły, aktywny i przyjazny pies myśliwski. Ma długie uszy i jedwabistą sierść."
+  }
+]
