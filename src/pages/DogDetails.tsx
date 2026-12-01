@@ -28,7 +28,7 @@ export const DogDetails = () => {
   return (
     <>
       <main>{getDogDetails()}</main>
-      <Link to='/dogs'>wroc do listy psów</Link>
+      <Link to='/dogs'>wróć do listy psów</Link>
     </>
   );
 };
